@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/kritikagrover83/45DaysLeetcodeChallenge/tree/master/0001-two-sum) |
 | [0027-remove-element](https://github.com/kritikagrover83/45DaysLeetcodeChallenge/tree/master/0027-remove-element) |
 | [0055-jump-game](https://github.com/kritikagrover83/45DaysLeetcodeChallenge/tree/master/0055-jump-game) |
 | [0057-insert-interval](https://github.com/kritikagrover83/45DaysLeetcodeChallenge/tree/master/0057-insert-interval) |
@@ -52,4 +53,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0027-remove-element](https://github.com/kritikagrover83/45DaysLeetcodeChallenge/tree/master/0027-remove-element) |
+## Hash Table
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/kritikagrover83/45DaysLeetcodeChallenge/tree/master/0001-two-sum) |
 <!---LeetCode Topics End-->
