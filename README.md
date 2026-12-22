@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/kritikagrover83/45DaysLeetcodeChallenge/tree/master/0002-add-two-numbers) |
 | [0029-divide-two-integers](https://github.com/kritikagrover83/45DaysLeetcodeChallenge/tree/master/0029-divide-two-integers) |
 | [0050-powx-n](https://github.com/kritikagrover83/45DaysLeetcodeChallenge/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/kritikagrover83/45DaysLeetcodeChallenge/tree/master/0066-plus-one) |
@@ -17,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/kritikagrover83/45DaysLeetcodeChallenge/tree/master/0002-add-two-numbers) |
 | [0050-powx-n](https://github.com/kritikagrover83/45DaysLeetcodeChallenge/tree/master/0050-powx-n) |
 ## String
 |  |
@@ -59,4 +61,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/kritikagrover83/45DaysLeetcodeChallenge/tree/master/0001-two-sum) |
+## Linked List
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/kritikagrover83/45DaysLeetcodeChallenge/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->
