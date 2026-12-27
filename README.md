@@ -75,18 +75,22 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/kritikagrover83/45DaysLeetcodeChallenge/tree/master/0094-binary-tree-inorder-traversal) |
+| [0100-same-tree](https://github.com/kritikagrover83/45DaysLeetcodeChallenge/tree/master/0100-same-tree) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/kritikagrover83/45DaysLeetcodeChallenge/tree/master/0094-binary-tree-inorder-traversal) |
+| [0100-same-tree](https://github.com/kritikagrover83/45DaysLeetcodeChallenge/tree/master/0100-same-tree) |
 | [0130-surrounded-regions](https://github.com/kritikagrover83/45DaysLeetcodeChallenge/tree/master/0130-surrounded-regions) |
 ## Binary Tree
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/kritikagrover83/45DaysLeetcodeChallenge/tree/master/0094-binary-tree-inorder-traversal) |
+| [0100-same-tree](https://github.com/kritikagrover83/45DaysLeetcodeChallenge/tree/master/0100-same-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0100-same-tree](https://github.com/kritikagrover83/45DaysLeetcodeChallenge/tree/master/0100-same-tree) |
 | [0130-surrounded-regions](https://github.com/kritikagrover83/45DaysLeetcodeChallenge/tree/master/0130-surrounded-regions) |
 ## Union-Find
 |  |
