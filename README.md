@@ -59,14 +59,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0027-remove-element](https://github.com/kritikagrover83/45DaysLeetcodeChallenge/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/kritikagrover83/45DaysLeetcodeChallenge/tree/master/0031-next-permutation) |
+| [0160-intersection-of-two-linked-lists](https://github.com/kritikagrover83/45DaysLeetcodeChallenge/tree/master/0160-intersection-of-two-linked-lists) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/kritikagrover83/45DaysLeetcodeChallenge/tree/master/0001-two-sum) |
+| [0160-intersection-of-two-linked-lists](https://github.com/kritikagrover83/45DaysLeetcodeChallenge/tree/master/0160-intersection-of-two-linked-lists) |
 ## Linked List
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/kritikagrover83/45DaysLeetcodeChallenge/tree/master/0002-add-two-numbers) |
+| [0160-intersection-of-two-linked-lists](https://github.com/kritikagrover83/45DaysLeetcodeChallenge/tree/master/0160-intersection-of-two-linked-lists) |
 ## Stack
 |  |
 | ------- |
