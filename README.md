@@ -111,4 +111,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0046-permutations](https://github.com/kritikagrover83/45DaysLeetcodeChallenge/tree/master/0046-permutations) |
+## Database
+|  |
+| ------- |
+| [0182-duplicate-emails](https://github.com/kritikagrover83/45DaysLeetcodeChallenge/tree/master/0182-duplicate-emails) |
 <!---LeetCode Topics End-->
