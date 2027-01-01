@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0065-valid-number](https://github.com/kritikagrover83/45DaysLeetcodeChallenge/tree/master/0065-valid-number) |
 | [0067-add-binary](https://github.com/kritikagrover83/45DaysLeetcodeChallenge/tree/master/0067-add-binary) |
 | [0097-interleaving-string](https://github.com/kritikagrover83/45DaysLeetcodeChallenge/tree/master/0097-interleaving-string) |
+| [0125-valid-palindrome](https://github.com/kritikagrover83/45DaysLeetcodeChallenge/tree/master/0125-valid-palindrome) |
 ## Array
 |  |
 | ------- |
@@ -59,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0027-remove-element](https://github.com/kritikagrover83/45DaysLeetcodeChallenge/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/kritikagrover83/45DaysLeetcodeChallenge/tree/master/0031-next-permutation) |
+| [0125-valid-palindrome](https://github.com/kritikagrover83/45DaysLeetcodeChallenge/tree/master/0125-valid-palindrome) |
 | [0160-intersection-of-two-linked-lists](https://github.com/kritikagrover83/45DaysLeetcodeChallenge/tree/master/0160-intersection-of-two-linked-lists) |
 ## Hash Table
 |  |
